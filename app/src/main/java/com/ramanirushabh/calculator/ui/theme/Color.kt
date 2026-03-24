@@ -1,0 +1,26 @@
+package com.ramanirushabh.calculator.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val PrimaryBlue = Color(0xFF2D6BFF)
+val OnPrimaryBlue = Color(0xFFFFFFFF)
+val SecondaryGray = Color(0xFFE7EAF0)
+val OnSecondaryGray = Color(0xFF151A24)
+val SecondaryGrayContainer = Color(0xFFD7DDEB)
+val OnSecondaryGrayContainer = Color(0xFF141A22)
+val OperatorOrange = Color(0xFFFFA726)
+val OnOperatorOrange = Color(0xFF1D1300)
+val OperatorOrangeContainer = Color(0xFFFFE0B2)
+val OnOperatorOrangeContainer = Color(0xFF271700)
+val BackgroundDark = Color(0xFF0E1117)
+val OnBackgroundDark = Color(0xFFF6F7FB)
+val SurfaceDark = Color(0xFF171B22)
+val OnSurfaceDark = Color(0xFFF6F7FB)
+val SurfaceVariantDark = Color(0xFF262B36)
+val OnSurfaceVariantDark = Color(0xFFE7EAF0)
+val BackgroundLight = Color(0xFFF6F7FB)
+val OnBackgroundLight = Color(0xFF10141A)
+val SurfaceLight = Color(0xFFFFFFFF)
+val OnSurfaceLight = Color(0xFF10141A)
+val SurfaceVariantLight = Color(0xFFE8EBF2)
+val OnSurfaceVariantLight = Color(0xFF10141A)
